@@ -1,0 +1,4 @@
+<?php
+require_once 'Auth.php';
+if (!empty($_SESSION['user'])) { header('Location: dashboard.php'); exit; }
+?><!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Login</title><style>body{font:16px Arial;background:#eef3f5;margin:0;padding:40px}.box{max-width:420px;margin:auto;background:white;padding:25px;border-radius:12px}input,button{padding:10px;width:100%;margin:8px 0;box-sizing:border-box}button{background:#125563;color:white;border:0;border-radius:6px}</style></head><body><div class="box"><h2>Login Praktikum</h2><?php if(isset($_GET['gagal'])) echo '<p>Login tidak berhasil.</p>'; ?><form action="proses_login.php" method="post"><input name="username" placeholder="Username" required><input type="password" name="password" placeholder="Password" required><button>Masuk</button></form><p>Akun demo: admin / Admin123!</p></div></body></html>
